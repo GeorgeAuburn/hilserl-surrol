@@ -1,0 +1,156 @@
+(surrol_v2) zjj@zjj:~/projects/SurRoL_v2$ bash setup_haptic.sh
+['touch_haptic_wrap.c', 'conio.c', 'touch_haptic.c']
+touch_haptic.c:42:1: warning: ‘stdcall’ attribute ignored [-Wattributes]
+   42 | HDCallbackCode HDCALLBACK DeviceAllInfoCallback_right(void *pUserData);
+      | ^~~~~~~~~~~~~~
+touch_haptic.c:43:1: warning: ‘stdcall’ attribute ignored [-Wattributes]
+   43 | HDCallbackCode HDCALLBACK DeviceAllInfoCallback_left(void *pUserData);
+      | ^~~~~~~~~~~~~~
+touch_haptic.c: In function ‘initTouch_right’:
+touch_haptic.c:77:9: warning: implicit declaration of function ‘getch’; did you mean ‘getc’? [-Wimplicit-function-declaration]
+   77 |         getch();
+      |         ^~~~~
+      |         getc
+touch_haptic.c: In function ‘startScheduler’:
+touch_haptic.c:242:16: warning: ‘return’ with a value, in function returning void [-Wreturn-type]
+  242 |         return -1;
+      |                ^
+touch_haptic.c:235:6: note: declared here
+  235 | void startScheduler()
+      |      ^~~~~~~~~~~~~~
+touch_haptic.c: At top level:
+touch_haptic.c:270:1: warning: ‘stdcall’ attribute ignored [-Wattributes]
+  270 | {
+      | ^
+touch_haptic.c:281:1: warning: ‘stdcall’ attribute ignored [-Wattributes]
+  281 | {
+      | ^
+touch_haptic.c:293:1: warning: ‘stdcall’ attribute ignored [-Wattributes]
+  293 | {
+      | ^
+touch_haptic.c: In function ‘DeviceAllInfoCallback_right’:
+touch_haptic.c:302:36: warning: passing argument 2 of ‘hdGetDoublev’ from incompatible pointer type [-Wincompatible-pointer-types]
+  302 |     hdGetDoublev(HD_LAST_POSITION, &pre_posistion);
+      |                                    ^~~~~~~~~~~~~~
+      |                                    |
+      |                                    HDdouble (*)[3] {aka double (*)[3]}
+In file included from /usr/include/HD/hd.h:24,
+                 from touch_haptic.c:38:
+/usr/include/HD/hdDevice.h:72:60: note: expected ‘HDdouble *’ {aka ‘double *’} but argument is of type ‘HDdouble (*)[3]’ {aka ‘double (*)[3]’}
+   72 | HDAPI void HDAPIENTRY hdGetDoublev(HDenum pname, HDdouble *params);
+      |                                                  ~~~~~~~~~~^~~~~~
+touch_haptic.c:303:41: warning: passing argument 2 of ‘hdGetDoublev’ from incompatible pointer type [-Wincompatible-pointer-types]
+  303 |     hdGetDoublev(HD_LAST_GIMBAL_ANGLES, &pre_angle);
+      |                                         ^~~~~~~~~~
+      |                                         |
+      |                                         HDdouble (*)[3] {aka double (*)[3]}
+In file included from /usr/include/HD/hd.h:24,
+                 from touch_haptic.c:38:
+/usr/include/HD/hdDevice.h:72:60: note: expected ‘HDdouble *’ {aka ‘double *’} but argument is of type ‘HDdouble (*)[3]’ {aka ‘double (*)[3]’}
+   72 | HDAPI void HDAPIENTRY hdGetDoublev(HDenum pname, HDdouble *params);
+      |                                                  ~~~~~~~~~~^~~~~~
+touch_haptic.c:306:39: warning: passing argument 2 of ‘hdGetDoublev’ from incompatible pointer type [-Wincompatible-pointer-types]
+  306 |     hdGetDoublev(HD_CURRENT_POSITION, &(pinfo->position));
+      |                                       ^~~~~~~~~~~~~~~~~~
+      |                                       |
+      |                                       HDdouble (*)[3] {aka double (*)[3]}
+In file included from /usr/include/HD/hd.h:24,
+                 from touch_haptic.c:38:
+/usr/include/HD/hdDevice.h:72:60: note: expected ‘HDdouble *’ {aka ‘double *’} but argument is of type ‘HDdouble (*)[3]’ {aka ‘double (*)[3]’}
+   72 | HDAPI void HDAPIENTRY hdGetDoublev(HDenum pname, HDdouble *params);
+      |                                                  ~~~~~~~~~~^~~~~~
+touch_haptic.c:307:44: warning: passing argument 2 of ‘hdGetDoublev’ from incompatible pointer type [-Wincompatible-pointer-types]
+  307 |     hdGetDoublev(HD_CURRENT_GIMBAL_ANGLES, &(pinfo->angle));
+      |                                            ^~~~~~~~~~~~~~~
+      |                                            |
+      |                                            HDdouble (*)[3] {aka double (*)[3]}
+In file included from /usr/include/HD/hd.h:24,
+                 from touch_haptic.c:38:
+/usr/include/HD/hdDevice.h:72:60: note: expected ‘HDdouble *’ {aka ‘double *’} but argument is of type ‘HDdouble (*)[3]’ {aka ‘double (*)[3]’}
+   72 | HDAPI void HDAPIENTRY hdGetDoublev(HDenum pname, HDdouble *params);
+      |                                                  ~~~~~~~~~~^~~~~~
+touch_haptic.c: At top level:
+touch_haptic.c:329:1: warning: ‘stdcall’ attribute ignored [-Wattributes]
+  329 | {
+      | ^
+touch_haptic.c: In function ‘DeviceAllInfoCallback_left’:
+touch_haptic.c:338:36: warning: passing argument 2 of ‘hdGetDoublev’ from incompatible pointer type [-Wincompatible-pointer-types]
+  338 |     hdGetDoublev(HD_LAST_POSITION, &pre_posistion);
+      |                                    ^~~~~~~~~~~~~~
+      |                                    |
+      |                                    HDdouble (*)[3] {aka double (*)[3]}
+In file included from /usr/include/HD/hd.h:24,
+                 from touch_haptic.c:38:
+/usr/include/HD/hdDevice.h:72:60: note: expected ‘HDdouble *’ {aka ‘double *’} but argument is of type ‘HDdouble (*)[3]’ {aka ‘double (*)[3]’}
+   72 | HDAPI void HDAPIENTRY hdGetDoublev(HDenum pname, HDdouble *params);
+      |                                                  ~~~~~~~~~~^~~~~~
+touch_haptic.c:339:41: warning: passing argument 2 of ‘hdGetDoublev’ from incompatible pointer type [-Wincompatible-pointer-types]
+  339 |     hdGetDoublev(HD_LAST_GIMBAL_ANGLES, &pre_angle);
+      |                                         ^~~~~~~~~~
+      |                                         |
+      |                                         HDdouble (*)[3] {aka double (*)[3]}
+In file included from /usr/include/HD/hd.h:24,
+                 from touch_haptic.c:38:
+/usr/include/HD/hdDevice.h:72:60: note: expected ‘HDdouble *’ {aka ‘double *’} but argument is of type ‘HDdouble (*)[3]’ {aka ‘double (*)[3]’}
+   72 | HDAPI void HDAPIENTRY hdGetDoublev(HDenum pname, HDdouble *params);
+      |                                                  ~~~~~~~~~~^~~~~~
+touch_haptic.c:342:39: warning: passing argument 2 of ‘hdGetDoublev’ from incompatible pointer type [-Wincompatible-pointer-types]
+  342 |     hdGetDoublev(HD_CURRENT_POSITION, &(pinfo->position));
+      |                                       ^~~~~~~~~~~~~~~~~~
+      |                                       |
+      |                                       HDdouble (*)[3] {aka double (*)[3]}
+In file included from /usr/include/HD/hd.h:24,
+                 from touch_haptic.c:38:
+/usr/include/HD/hdDevice.h:72:60: note: expected ‘HDdouble *’ {aka ‘double *’} but argument is of type ‘HDdouble (*)[3]’ {aka ‘double (*)[3]’}
+   72 | HDAPI void HDAPIENTRY hdGetDoublev(HDenum pname, HDdouble *params);
+      |                                                  ~~~~~~~~~~^~~~~~
+touch_haptic.c:343:44: warning: passing argument 2 of ‘hdGetDoublev’ from incompatible pointer type [-Wincompatible-pointer-types]
+  343 |     hdGetDoublev(HD_CURRENT_GIMBAL_ANGLES, &(pinfo->angle));
+      |                                            ^~~~~~~~~~~~~~~
+      |                                            |
+      |                                            HDdouble (*)[3] {aka double (*)[3]}
+In file included from /usr/include/HD/hd.h:24,
+                 from touch_haptic.c:38:
+/usr/include/HD/hdDevice.h:72:60: note: expected ‘HDdouble *’ {aka ‘double *’} but argument is of type ‘HDdouble (*)[3]’ {aka ‘double (*)[3]’}
+   72 | HDAPI void HDAPIENTRY hdGetDoublev(HDenum pname, HDdouble *params);
+      |                                                  ~~~~~~~~~~^~~~~~
+touch_haptic_wrap.c: In function ‘_wrap_initTouch_right’:
+touch_haptic_wrap.c:3200:17: warning: implicit declaration of function ‘initTouch_right’; did you mean ‘_wrap_initTouch_right’? [-Wimplicit-function-declaration]
+ 3200 |   result = (int)initTouch_right();
+      |                 ^~~~~~~~~~~~~~~
+      |                 _wrap_initTouch_right
+touch_haptic_wrap.c: In function ‘_wrap_initTouch_left’:
+touch_haptic_wrap.c:3213:17: warning: implicit declaration of function ‘initTouch_left’; did you mean ‘_wrap_initTouch_left’? [-Wimplicit-function-declaration]
+ 3213 |   result = (int)initTouch_left();
+      |                 ^~~~~~~~~~~~~~
+      |                 _wrap_initTouch_left
+touch_haptic_wrap.c: In function ‘_wrap_startScheduler’:
+touch_haptic_wrap.c:3225:3: warning: implicit declaration of function ‘startScheduler’; did you mean ‘_wrap_startScheduler’? [-Wimplicit-function-declaration]
+ 3225 |   startScheduler();
+      |   ^~~~~~~~~~~~~~
+      |   _wrap_startScheduler
+touch_haptic_wrap.c: In function ‘_wrap_stopScheduler’:
+touch_haptic_wrap.c:3237:3: warning: implicit declaration of function ‘stopScheduler’; did you mean ‘_wrap_stopScheduler’? [-Wimplicit-function-declaration]
+ 3237 |   stopScheduler();
+      |   ^~~~~~~~~~~~~
+      |   _wrap_stopScheduler
+touch_haptic_wrap.c: In function ‘_wrap_closeTouch_left’:
+touch_haptic_wrap.c:3249:3: warning: implicit declaration of function ‘closeTouch_left’; did you mean ‘_wrap_closeTouch_left’? [-Wimplicit-function-declaration]
+ 3249 |   closeTouch_left();
+      |   ^~~~~~~~~~~~~~~
+      |   _wrap_closeTouch_left
+touch_haptic_wrap.c: In function ‘_wrap_closeTouch_right’:
+touch_haptic_wrap.c:3261:3: warning: implicit declaration of function ‘closeTouch_right’; did you mean ‘_wrap_closeTouch_right’? [-Wimplicit-function-declaration]
+ 3261 |   closeTouch_right();
+      |   ^~~~~~~~~~~~~~~~
+      |   _wrap_closeTouch_right
+touch_haptic_wrap.c: In function ‘_wrap_getDeviceAction_right’:
+touch_haptic_wrap.c:3287:3: warning: implicit declaration of function ‘getDeviceAction_right’; did you mean ‘_wrap_getDeviceAction_right’? [-Wimplicit-function-declaration]
+ 3287 |   getDeviceAction_right(arg1,arg2);
+      |   ^~~~~~~~~~~~~~~~~~~~~
+      |   _wrap_getDeviceAction_right
+touch_haptic_wrap.c: In function ‘_wrap_getDeviceAction_left’:
+touch_haptic_wrap.c:3313:3: warning: implicit declaration of function ‘getDeviceAction_left’; did you mean ‘_wrap_getDeviceAction_left’? [-Wimplicit-function-declaration]
+ 3313 |   getDeviceAction_left(arg1,arg2);
+      |   ^~~~~~~~~~~~~~~~~~~~
+      |   _wrap_getDeviceAction_left
